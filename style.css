@@ -1,0 +1,80 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+article {
+  width: 29rem;
+  height: 25rem;
+  background-color: lightgray;
+  margin: 6rem;
+  padding: 1rem;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+article .top {
+  display: flex;
+  justify-content: space-between;
+}
+article .top span {
+  color: darkorange;
+  font-weight: bolder;
+}
+article .top .l {
+  -webkit-text-decoration: line-through darkorange;
+          text-decoration: line-through darkorange;
+}
+article .mid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+article .mid .butt {
+  display: flex;
+  width: 13rem;
+  padding: 7px;
+  gap: 2rem;
+  border: 0;
+  border-radius: 10px;
+}
+article .bot {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+article .bot .y {
+  border: 0;
+  background-color: darkorange;
+  padding: 1rem;
+  border-radius: 1rem;
+  color: white;
+}
+article .bot .botb {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+article .bot .botb .sed {
+  width: 48%;
+  padding: 0.8rem;
+  border: 0;
+  border-radius: 10px;
+}
+article .bot .botb .dam {
+  width: 48%;
+  padding: 0.8rem;
+  border: 0;
+  border-radius: 10px;
+  background-color: rgb(245, 175, 46);
+}
+
+.kaka::after {
+  content: "";
+  display: block;
+  background-color: white;
+  height: 2px;
+  width: 27rem;
+}/*# sourceMappingURL=style.css.map */
